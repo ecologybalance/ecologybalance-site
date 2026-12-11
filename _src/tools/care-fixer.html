@@ -1,0 +1,39 @@
+<!--
+title: Care fixer: fix smells, stains, pilling and shrinking | Ecology Balance
+description: Pick a clothing problem and get step-by-step fixes for musty smells, oil stains, coffee and wine, pilling, shrunk sweaters and yellow underarms.
+layout: page
+-->
+<header class="page-head"><div class="in"><p class="label">Free tool</p><h1>Care fixer</h1><p class="dek">Pick the problem. Get the steps we use on secondhand clothes before they go back into circulation. Always check the care label first.</p></div></header>
+<section class="block block--tight"><div class="in fixer" data-fixer>
+  <div class="fixer-pick" role="tablist" aria-label="Choose a problem">
+    <button role="tab" type="button" data-fix="smell">Musty or thrift smell</button>
+    <button role="tab" type="button" data-fix="oil">Oil or grease stain</button>
+    <button role="tab" type="button" data-fix="tannin">Coffee, tea or wine</button>
+    <button role="tab" type="button" data-fix="pilling">Pilling</button>
+    <button role="tab" type="button" data-fix="shrunk">Shrunk wool sweater</button>
+    <button role="tab" type="button" data-fix="yellow">Yellow underarms</button>
+  </div>
+  <div class="fixer-out" role="tabpanel" aria-live="polite"></div>
+</div></section>
+<script type="application/json" id="fixer-data">
+{
+ "smell": {"title": "Musty or thrift smell", "time": "1 to 2 days, mostly waiting", "need": ["White vinegar", "Baking soda", "Unscented detergent"],
+  "steps": ["Hang the piece in fresh air for a day, in shade or by an open window.", "Soak it for 30 to 60 minutes in cool water with about one cup of white vinegar.", "Wash on the coolest setting the label allows with a little unscented detergent and half a cup of baking soda in the drum.", "Dry it outside or near airflow. Skip the dryer until the smell is gone, because heat can set odors.", "Sniff test. Smoke or mildew may need a second round."],
+  "avoid": "Do not cover the smell with perfume or fabric spray. It comes back once the scent fades.", "guide": ["guides/musty-smell-thrifted-clothes.html", "Read the full musty smell guide"]},
+ "oil": {"title": "Oil or grease stain", "time": "20 minutes plus a wash", "need": ["Cornstarch or baking soda", "Plain dish soap", "Soft brush or old toothbrush"],
+  "steps": ["Blot off any excess oil. Do not rub it deeper.", "Cover the spot with cornstarch or baking soda and let it sit 15 minutes to pull oil out, then brush it off.", "Work a drop of plain dish soap into the stain from both sides of the fabric.", "Let it sit 10 minutes, then wash in the warmest water the label allows.", "Air dry and check the spot before it goes anywhere near a dryer."],
+  "avoid": "Heat sets oil stains. Never machine dry until the stain is fully gone."},
+ "tannin": {"title": "Coffee, tea or wine", "time": "15 minutes plus a wash", "need": ["Cold water", "Plain dish soap", "Oxygen-based stain remover (optional)"],
+  "steps": ["Blot right away. Then flush the stain with cold water from the back of the fabric so it is pushed out, not through.", "Work in a little dish soap and rinse again.", "For an older stain on colorfast fabric, soak in an oxygen-based cleaner per its directions.", "Wash as usual and air dry until you are sure it is gone."],
+  "avoid": "Skip hot water at the start. It can set tannin stains."},
+ "pilling": {"title": "Pilling", "time": "10 minutes", "need": ["Fabric shaver, sweater comb or a new disposable razor"],
+  "steps": ["Lay the piece flat on a table, smoothing out wrinkles.", "Glide the shaver or comb lightly in one direction. Let the tool do the work.", "Shake or lint-roll away the loose pills.", "From now on, wash it inside out on a gentle cycle and dry it flat."],
+  "avoid": "Do not pull pills off by hand. It loosens more fibers and makes the next round worse.", "guide": ["guides/spot-quality-fabric.html", "How to spot fabric that will not pill"]},
+ "shrunk": {"title": "Shrunk wool sweater", "time": "1 hour plus drying", "need": ["Lukewarm water", "Hair conditioner or baby shampoo", "Two towels"],
+  "steps": ["Soak the sweater for 30 minutes in lukewarm water with one to two tablespoons of hair conditioner. This relaxes the fibers.", "Do not rinse. Press the water out gently. Never wring.", "Roll it in a towel to remove more water.", "Lay it flat on a dry towel and gently stretch it back toward its original shape, a little at a time.", "Let it dry flat, reshaping once or twice as it dries."],
+  "avoid": "This works best on wool and other animal fibers, and best on mild shrinking. Felted wool may not come all the way back."},
+ "yellow": {"title": "Yellow underarm stains", "time": "1 hour plus a wash", "need": ["Baking soda", "Plain dish soap", "3% hydrogen peroxide (whites only)"],
+  "steps": ["Mix baking soda with a little water into a paste. For whites only, mix baking soda, a splash of 3% hydrogen peroxide and a drop of dish soap instead.", "Test on an inside seam first to make sure the color holds.", "Scrub the paste into the stain with a soft brush and let it sit 30 to 60 minutes.", "Wash as usual and air dry. Repeat if needed."],
+  "avoid": "Do not use chlorine bleach on these stains. It can make the yellowing worse."}
+}
+</script>

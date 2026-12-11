@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ecologybalance.com/sitemap.xml

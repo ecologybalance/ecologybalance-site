@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="A clothing rack of cleaned and graded secondhand pieces">
+<rect width="1200" height="560" fill="#F9F5F2"/>
+<rect y="470" width="1200" height="90" fill="#B9D39F"/>
+<path d="M200 90h800M220 90v380M980 90v380M180 470h80M940 470h80" stroke="#102A17" stroke-width="8"/>
+<g fill="none" stroke="#102A17" stroke-width="4"><path d="M300 90v20M420 90v20M540 90v20M660 90v20M780 90v20M880 90v20"/></g>
+<path d="M260 110h80l30 30v260H230V140z" fill="#427829"/>
+<path d="M380 110h80l25 40-20 10v230H375V160l-20-10z" fill="#AA8977"/>
+<path d="M500 110h80l40 60-30 15v215H490V185l-30-15z" fill="#B9D39F" stroke="#102A17" stroke-width="3"/>
+<path d="M620 110h80l20 30v300H600V140z" fill="#55726A"/>
+<path d="M740 110h80l30 50-20 10v200h-100V170l-20-10z" fill="#7F9940"/>
+<path d="M850 110h60l20 30v220h-100V140z" fill="#004F11"/>
+<g transform="translate(395 230)"><rect width="50" height="30" fill="#F9F5F2" stroke="#102A17" stroke-width="3"/><text x="25" y="22" font-family="Montserrat,Arial,sans-serif" font-size="18" font-weight="800" fill="#102A17" text-anchor="middle">A</text></g>
+<g transform="translate(755 250)"><rect width="50" height="30" fill="#F9F5F2" stroke="#102A17" stroke-width="3"/><text x="25" y="22" font-family="Montserrat,Arial,sans-serif" font-size="18" font-weight="800" fill="#102A17" text-anchor="middle">B</text></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="A magnifying glass over a close woven fabric">
+<defs><pattern id="w" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#F9F5F2"/><rect x="0" y="4" width="20" height="12" fill="#B9D39F"/><rect x="20" y="24" width="20" height="12" fill="#B9D39F"/><rect x="24" y="0" width="12" height="20" fill="#7F9940"/><rect x="4" y="20" width="12" height="20" fill="#7F9940"/></pattern>
+<pattern id="w2" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#F9F5F2"/><rect x="0" y="8" width="40" height="24" fill="#B9D39F"/><rect x="40" y="48" width="40" height="24" fill="#B9D39F"/><rect x="48" y="0" width="24" height="40" fill="#7F9940"/><rect x="8" y="40" width="24" height="40" fill="#7F9940"/></pattern>
+<clipPath id="c"><circle cx="560" cy="260" r="170"/></clipPath></defs>
+<rect width="1200" height="560" fill="url(#w)"/>
+<rect width="1200" height="560" fill="#F9F5F2" opacity=".35"/>
+<g clip-path="url(#c)"><rect width="1200" height="560" fill="url(#w2)"/></g>
+<circle cx="560" cy="260" r="170" fill="none" stroke="#102A17" stroke-width="14"/>
+<path d="M690 390l150 150" stroke="#102A17" stroke-width="40" stroke-linecap="square"/>
+<path d="M690 390l40 40" stroke="#AA8977" stroke-width="40"/>
+</svg>
