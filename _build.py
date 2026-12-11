@@ -25,6 +25,7 @@ HEAD = """<!DOCTYPE html>
     <li><a href="/#care">Clothing care</a></li>
     <li><a href="/#home">Low-waste home</a></li>
     <li><a href="/about.html">About</a></li>
+    <li><a href="https://www.ebay.com/usr/eoth_sda" rel="noopener">Shop the closet</a></li>
   </ul></nav>
 </div></header>
 <main>
