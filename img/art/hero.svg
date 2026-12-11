@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-label="Folded secondhand clothes on a wooden hanger with a leaf">
+<rect width="560" height="520" fill="#B9D39F"/>
+<circle cx="430" cy="120" r="70" fill="#F9F5F2" opacity=".55"/>
+<path d="M280 70c-18 0-30 13-30 28h14c0-8 7-15 16-15s16 7 16 15c0 7-5 12-12 15l-4 2v24" fill="none" stroke="#102A17" stroke-width="6" stroke-linecap="square"/>
+<path d="M280 140 120 230h320z" fill="none" stroke="#102A17" stroke-width="6" stroke-linejoin="miter"/>
+<path d="M150 230h260v70l-40 18v96H190v-96l-40-18z" fill="#F9F5F2" stroke="#102A17" stroke-width="5"/>
+<path d="M245 230c0 22 16 36 35 36s35-14 35-36" fill="none" stroke="#102A17" stroke-width="5"/>
+<path d="M190 330h180M190 360h180" stroke="#55726A" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<rect x="90" y="420" width="380" height="34" fill="#427829"/>
+<rect x="110" y="454" width="340" height="30" fill="#004F11"/>
+<rect x="130" y="392" width="300" height="28" fill="#AA8977"/>
+<path d="M470 300c-60-10-96 30-96 90 60 6 100-30 96-90z" fill="#7F9940"/>
+<path d="M378 386c26-30 50-50 84-78" stroke="#004F11" stroke-width="5" fill="none"/>
+</svg>

@@ -1,0 +1,33 @@
+<!--
+title: Ask a question | Ecology Balance
+description: Send Ecology Balance a question about secondhand shopping, clothing care or low-waste living. We read every message.
+layout: page
+-->
+<header class="page-head"><div class="in"><p class="label">Ask us</p><h1>Stuck on a stain, a smell or a thrift find?</h1><p class="dek">Send it over. We read every message, reply when we can, and turn the best questions into guides.</p></div></header>
+<div class="in ask-grid">
+  <form class="ask" name="eb-question" data-eb-form="question" autocomplete="on">
+    <div class="row2">
+      <div class="field"><label for="q-fn">First name</label><input id="q-fn" name="first_name" type="text" autocomplete="given-name" required maxlength="60"></div>
+      <div class="field"><label for="q-em">Email</label><input id="q-em" name="email" type="email" autocomplete="email" required maxlength="120"></div>
+    </div>
+    <fieldset class="field">
+      <legend>What is it about?</legend>
+      <div class="pills">
+        <label><input type="radio" name="question_topic" value="Clothing care" required><span>Clothing care</span></label>
+        <label><input type="radio" name="question_topic" value="Secondhand shopping"><span>Secondhand shopping</span></label>
+        <label><input type="radio" name="question_topic" value="Low-waste home"><span>Low-waste home</span></label>
+        <label><input type="radio" name="question_topic" value="Buying from our closet"><span>Buying from our closet</span></label>
+        <label><input type="radio" name="question_topic" value="My data or privacy"><span>My data or privacy</span></label>
+        <label><input type="radio" name="question_topic" value="Something else"><span>Something else</span></label>
+      </div>
+    </fieldset>
+    <div class="field"><label for="q-msg">Your question</label><textarea id="q-msg" name="message" rows="6" required maxlength="2000" placeholder="Tell us what happened, the fabric if you know it, and what you have tried."></textarea><span class="counter" data-counter-for="q-msg">0 / 2000</span></div>
+    <button class="btn" type="submit"><span class="btn-label">Send question</span><span class="btn-busy" aria-hidden="true"></span></button>
+    <p class="fine">We use your email only to reply. <a href="/privacy.html">Privacy</a></p>
+    <div class="done" role="status" aria-live="polite" hidden><svg class="ico done-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m5 12 5 5 9-10"/></svg><div><strong>Got it<span data-name></span>. Thank you.</strong><span>We will reply to your email. While you wait, the <a href="/tools/care-fixer.html">care fixer</a> may already have your answer.</span></div></div>
+  </form>
+  <aside class="about-side">
+    <div class="side-card side-card--leaf"><p class="label">Quick answers</p><p>Most smell, stain and pilling questions are covered in two minutes by the care fixer.</p><a class="btn btn-line" href="/tools/care-fixer.html">Open the care fixer</a></div>
+    <div class="side-card"><p class="label">Popular guides</p><ul class="plain"><li><a href="/guides/musty-smell-thrifted-clothes.html">Musty smell in thrifted clothes</a></li><li><a href="/guides/spot-quality-fabric.html">Spot quality fabric in 10 seconds</a></li><li><a href="/guides/laundry-detergent-sheets-vs-pods-vs-tablets.html">Detergent sheets vs pods vs tablets</a></li></ul></div>
+  </aside>
+</div>

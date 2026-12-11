@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="A thrifted sweater drying on a line in fresh air and sunshine">
+<rect width="1200" height="560" fill="#B9D39F"/>
+<circle cx="1000" cy="130" r="80" fill="#F9F5F2"/>
+<path d="M60 120 Q600 190 1140 110" fill="none" stroke="#102A17" stroke-width="5"/>
+<g transform="translate(420 150)"><path d="M0 40 90 0h180l90 40 40 150-70 20-30-90v250H70V120l-30 90-70-20z" fill="#F9F5F2" stroke="#102A17" stroke-width="5" stroke-linejoin="round"/><path d="M130 0c0 30 22 45 50 45s50-15 50-45" fill="none" stroke="#102A17" stroke-width="5"/><path d="M90 300h180M90 330h180" stroke="#427829" stroke-width="6"/><rect x="110" y="-20" width="16" height="44" fill="#AA8977"/><rect x="236" y="-20" width="16" height="44" fill="#AA8977"/></g>
+<path d="M130 300c40-20 80-20 120 0s80 20 120 0M110 380c40-20 80-20 120 0s80 20 120 0M860 330c40-20 80-20 120 0s80 20 120 0M880 410c40-20 80-20 120 0" fill="none" stroke="#F9F5F2" stroke-width="6" stroke-linecap="round"/>
+<path d="M240 520c-50-80 0-150 90-160 10 90-40 150-90 160z" fill="#427829"/><path d="M246 516c20-50 40-90 80-150" stroke="#004F11" stroke-width="4" fill="none"/>
+</svg>
