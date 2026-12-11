@@ -59,3 +59,4 @@ footer{padding:36px 0;font-size:.85rem;color:var(--muted)}
 footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{color:var(--muted)}
 .mark2{height:38px;width:auto}
+.ghl-form{max-width:520px;margin-top:16px}
