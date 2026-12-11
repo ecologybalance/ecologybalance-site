@@ -89,6 +89,20 @@ def add_heading_ids(body):
     body = re.sub(r"<h2([^>]*)>(.*?)</h2>", rep, body)
     return body, toc
 
+def label_table(m):
+    """Wrap a table for scrolling and label each cell so phones can show rows as cards."""
+    t = m[0]
+    heads = [re.sub(r"<.*?>", "", h) for h in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
+    def row(r):
+        i = [0]
+        def cell(c):
+            lab = heads[i[0]] if i[0] < len(heads) else ""
+            i[0] += 1
+            return f'<td data-l="{esc(lab)}">'
+        return re.sub(r"<td>", cell, r[0])
+    t = re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
+    return '<div class="table-wrap">' + t.replace("<table>", '<table class="stack">') + "</div>"
+
 def read_minutes(body):
     words = len(re.sub(r"<.*?>", " ", body).split())
     return max(2, round(words / 220))
@@ -210,7 +224,7 @@ def guide_card(g, size=""):
 def guide_page(g, guides):
     t = TOPICS[g["topic"]]
     body, toc = add_heading_ids(g["body"])
-    body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
+    body = re.sub(r"<table>.*?</table>", label_table, body, flags=re.S)
     toc_html = "".join(f'<li><a href="#{sid}">{esc(txt)}</a></li>' for sid, txt in toc)
     related = [x for x in guides if x is not g]
     related.sort(key=lambda x: (x["topic"] != g["topic"], x["title"]))
@@ -275,7 +289,7 @@ def home(guides):
       <p class="lede">We clean, grade and resell used clothing every week. Here is everything that work has taught us about finding good secondhand pieces, keeping clothes wearable for years, and cutting waste at home.</p>
       <form class="hero-search" role="search" data-hero-search>
         <label class="sr" for="hero-q">Search the guides</label>
-        {icon(ICONS["search"])}<input id="hero-q" type="search" placeholder="What do you need help with?" autocomplete="off">
+        {icon(ICONS["search"])}<input id="hero-q" type="search" placeholder="Search the guides" autocomplete="off">
         <button class="btn" type="submit">Search</button>
       </form>
       <div class="chips"><span>Popular:</span>{chips}</div>
